@@ -1,0 +1,39 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment files
+.env
+instance/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs and local artifacts
+*.log
+*.sqlite3
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Model and data artifacts (keep if needed)
+# models/*.pkl
+# notebooks/
